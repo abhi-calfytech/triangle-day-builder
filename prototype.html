@@ -1,0 +1,362 @@
+<title>Triangle Day Builder</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: phone-first planner. Controls card on the left, itinerary timeline on the right; pipeline strip below. */
+:root{
+  --bg:#F5F7F4; --surface:#FFFFFF; --sunk:#EBEFEA; --fg:#18211D; --muted:#56635C; --line:#D5DDD6;
+  --pine:#1F6F5C; --pine-soft:#DCEEE7; --amber:#B86A0A; --amber-soft:#FBEBD3;
+  --ok:#1E7A45; --ok-soft:#DDF2E4; --warn:#A35C00; --warn-soft:#FCEBD2; --bad:#B3261E; --bad-soft:#F9DEDC;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0F1513; --surface:#17201C; --sunk:#1F2A25; --fg:#E7EEEA; --muted:#9AAAA2; --line:#2C3934;
+  --pine:#5CC4A4; --pine-soft:#173A31; --amber:#F0A947; --amber-soft:#3A2A12;
+  --ok:#6FD39A; --ok-soft:#173A26; --warn:#F2B35E; --warn-soft:#3B2A12; --bad:#F2928B; --bad-soft:#3E1D1B; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0F1513; --surface:#17201C; --sunk:#1F2A25; --fg:#E7EEEA; --muted:#9AAAA2; --line:#2C3934;
+  --pine:#5CC4A4; --pine-soft:#173A31; --amber:#F0A947; --amber-soft:#3A2A12;
+  --ok:#6FD39A; --ok-soft:#173A26; --warn:#F2B35E; --warn-soft:#3B2A12; --bad:#F2928B; --bad-soft:#3E1D1B; color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 48px}
+.wrap{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:24px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,42px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:20px;font-weight:600}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.lede{color:var(--muted);max-width:60ch;margin:6px 0 0}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--amber-soft);color:var(--amber)}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px}
+.grid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:20px;align-items:start}
+@media (max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:14px;min-width:0}
+label,.lbl{font-size:13px;font-weight:600;color:var(--muted);display:block;margin-bottom:6px}
+select,input[type=number],input[type=date],input[type=time]{width:100%;font:inherit;color:var(--fg);background:var(--sunk);border:1px solid var(--line);border-radius:9px;padding:9px 10px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{flex:1 1 auto;font:inherit;font-size:13px;font-weight:600;padding:8px 10px;border-radius:9px;border:1px solid var(--line);background:var(--sunk);color:var(--fg);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.seg button[aria-pressed="true"]{background:var(--pine);border-color:var(--pine);color:var(--surface)}
+.check{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--fg);font-weight:500}
+.btn{font:inherit;font-weight:600;font-size:14px;border-radius:10px;padding:10px 14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none}
+.btn.primary{background:var(--pine);border-color:var(--pine);color:var(--surface)}
+.btn.amber{background:var(--amber-soft);border-color:transparent;color:var(--amber)}
+.btn:focus-visible,.seg button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.btns .btn{flex:1 1 auto}
+svg.lucide{width:16px;height:16px;flex:none}
+/* itinerary */
+.plan-head{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:flex-start}
+.budget{display:flex;flex-direction:column;gap:6px}
+.bar{height:10px;border-radius:999px;background:var(--sunk);overflow:hidden}
+.bar>span{display:block;height:100%;background:var(--pine);border-radius:999px;transition:width .3s}
+.bar.over>span{background:var(--bad)}
+.budget-row{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.timeline{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+.stop{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;position:relative;padding-bottom:16px}
+.stop:not(:last-child)::before{content:"";position:absolute;left:31px;top:30px;bottom:0;width:2px;background:var(--line)}
+.time{font-family:var(--mono);font-size:13px;color:var(--pine);text-align:center;padding-top:4px}
+.time small{display:block;color:var(--muted);font-size:11px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px;background:var(--surface);min-width:0}
+.card-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;flex-wrap:wrap}
+.card h3{font-size:17px;font-weight:600}
+.cat{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.cost{font-family:var(--mono);font-size:14px;white-space:nowrap}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted)}
+.meta span{display:inline-flex;align-items:center;gap:5px}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px}
+.pill.ok{background:var(--ok-soft);color:var(--ok)} .pill.warn{background:var(--warn-soft);color:var(--warn)} .pill.bad{background:var(--bad-soft);color:var(--bad)}
+.why{font-size:14px;margin:0}
+.links{display:flex;gap:12px;flex-wrap:wrap;font-size:13px}
+.links a{color:var(--pine);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
+.dropped{border:1px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.dropped strong{color:var(--fg)}
+.locals{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.quote{background:var(--sunk);border-radius:12px;padding:12px 14px;font-size:14px;display:flex;flex-direction:column;gap:6px}
+.quote .src{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:5px}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line)}
+.tabs button{font:inherit;font-weight:600;font-size:14px;background:none;border:0;border-bottom:2px solid transparent;padding:8px 12px;color:var(--muted);cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.tabs button[aria-selected="true"]{color:var(--fg);border-color:var(--pine)}
+.rate{display:flex;flex-direction:column;gap:12px}
+.rate-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px}
+.stars{display:flex;gap:2px}
+.stars button{background:none;border:0;cursor:pointer;color:var(--line);padding:2px}
+.stars button.on{color:var(--amber)}
+.stars svg.lucide{width:20px;height:20px}
+textarea{grid-column:1/-1;width:100%;font:inherit;font-size:14px;color:var(--fg);background:var(--sunk);border:1px solid var(--line);border-radius:9px;padding:8px 10px;resize:vertical;min-height:44px}
+.toast{font-size:13px;color:var(--ok);min-height:1em}
+/* pipeline */
+.pipe{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+@media (max-width:960px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.step .n{font-family:var(--mono);font-size:12px;color:var(--amber)}
+.step h3{font-size:15px;font-weight:600;display:flex;gap:6px;align-items:center}
+.step p{margin:0;font-size:13px;color:var(--muted)}
+.who{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--pine)}
+.note{font-size:13px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div>
+      <div class="eyebrow">Research Triangle · prototype</div>
+      <h1>Triangle Day Builder</h1>
+      <p class="lede">Plan it, share it, remember it. Pick a town, a vibe and a budget. You get a timed plan where every stop is open when you arrive.</p>
+    </div>
+    
+  </header>
+
+  <div class="grid">
+    <!-- Controls -->
+    <form class="panel" id="form" autocomplete="off">
+      <div>
+        <label for="town">Town</label>
+        <select id="town">
+          <option>Raleigh</option><option>Durham</option><option>Chapel Hill</option><option>Cary</option>
+          <option>Apex</option><option>Holly Springs</option><option>Fuquay-Varina</option>
+        </select>
+      </div>
+      <div>
+        <span class="lbl">Outing</span>
+        <div class="seg" data-group="outing">
+          <button type="button" data-v="date" aria-pressed="true"><i data-lucide="heart"></i>Date night</button>
+          <button type="button" data-v="girls" aria-pressed="false"><i data-lucide="users"></i>Girls' night</button>
+        </div>
+      </div>
+      <div>
+        <span class="lbl">Mood</span>
+        <div class="seg" data-group="mood">
+          <button type="button" data-v="relax" aria-pressed="true"><i data-lucide="flower-2"></i>Relax</button>
+          <button type="button" data-v="creative" aria-pressed="false"><i data-lucide="palette"></i>Creative</button>
+          <button type="button" data-v="foodie" aria-pressed="false"><i data-lucide="utensils"></i>Foodie</button>
+          <button type="button" data-v="fun" aria-pressed="false"><i data-lucide="sparkles"></i>Fun</button>
+        </div>
+      </div>
+      <div class="row2">
+        <div><label for="budget">Budget ($)</label><input id="budget" type="number" min="10" step="5" value="150"></div>
+        <div><label for="party">People</label><input id="party" type="number" min="1" max="12" value="2"></div>
+      </div>
+      <div class="row2">
+        <div><label for="day">Day</label>
+          <select id="day"><option value="5" selected>Friday</option><option value="6">Saturday</option><option value="0">Sunday</option><option value="1">Monday</option><option value="2">Tuesday</option><option value="3">Wednesday</option><option value="4">Thursday</option></select>
+        </div>
+        <div><label for="start">Start time</label><input id="start" type="time" value="18:00"></div>
+      </div>
+      <div>
+        <label for="hours">Hours available</label>
+        <input id="hours" type="number" min="1" max="12" value="4">
+      </div>
+      <label class="check" for="allday"><input id="allday" type="checkbox"> I'm free all day, you decide</label>
+      <div class="btns">
+        <button class="btn primary" type="submit"><i data-lucide="route"></i>Build my day</button>
+        <button class="btn amber" type="button" id="surprise"><i data-lucide="dices"></i>Surprise me</button>
+      </div>
+      <p class="note">No bookings are made. Each stop links to the provider to book or request a quote.</p>
+    </form>
+
+    <!-- Output -->
+    <section class="panel" aria-live="polite">
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true" data-tab="plan"><i data-lucide="calendar-clock"></i>Plan</button>
+        <button role="tab" aria-selected="false" data-tab="rate"><i data-lucide="star"></i>How was it?</button>
+      </div>
+
+      <div id="tab-plan" style="display:flex;flex-direction:column;gap:16px">
+        <div class="plan-head">
+          <div>
+            <div class="eyebrow" id="plan-eyebrow"></div>
+            <h2 id="plan-title"></h2>
+            <p class="lede" id="plan-vibe" style="margin-top:2px"></p>
+          </div>
+        </div>
+        <div class="budget">
+          <div class="bar" id="bar"><span id="bar-fill"></span></div>
+          <div class="budget-row"><span id="spent"></span><span id="left"></span></div>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+        <div id="dropped"></div>
+        <div>
+          <h2 style="font-size:17px;margin-bottom:10px;display:flex;gap:8px;align-items:center"><i data-lucide="message-circle"></i>What locals are saying</h2>
+          <div class="locals" id="locals"></div>
+        </div>
+        <div>
+          <span class="lbl">Share the plan</span>
+          <div class="btns">
+            <a class="btn" id="sms" href="#"><i data-lucide="message-square"></i>Text it</a>
+            <a class="btn" id="mail" href="#"><i data-lucide="mail"></i>Email it</a>
+            <button class="btn" type="button" id="copy"><i data-lucide="copy"></i>Copy plan</button>
+          </div>
+          <div class="toast" id="toast"></div>
+        </div>
+      </div>
+
+      <div id="tab-rate" class="rate" hidden></div>
+    </section>
+  </div>
+
+  <!-- Pipeline -->
+  <section style="display:flex;flex-direction:column;gap:12px">
+    <div>
+      <div class="eyebrow">How each plan is built</div>
+      <h2>From your choices to a plan you can share</h2>
+    </div>
+    <div class="pipe">
+      <div class="step"><span class="n">1</span><h3><i data-lucide="sliders-horizontal"></i>Your choices</h3><p>Town, outing, mood, budget, day, start time, hours or "all day".</p><span class="who">Form</span></div>
+      <div class="step"><span class="n">2</span><h3><i data-lucide="search"></i>Find places</h3><p>Restaurants, spas, classes, markets and events with ticket links, in that town.</p><span class="who">Tavily search</span></div>
+      <div class="step"><span class="n">3</span><h3><i data-lucide="message-circle"></i>Local picks</h3><p>Reddit and TikTok threads, shown as opinion with links.</p><span class="who">Tavily search, filtered</span></div>
+      <div class="step"><span class="n">4</span><h3><i data-lucide="file-search"></i>Read the pages</h3><p>Hours, address and prices from each venue's own site.</p><span class="who">Tavily extract</span></div>
+      <div class="step"><span class="n">5</span><h3><i data-lucide="wand-sparkles"></i>Order the day</h3><p>One call returns the timed plan as JSON. Known places only.</p><span class="who">Claude</span></div>
+      <div class="step"><span class="n">6</span><h3><i data-lucide="shield-check"></i>Check it</h3><p>Open at that time? Under budget? Source found? Otherwise flag or drop it.</p><span class="who">Code, no AI</span></div>
+    </div>
+  </section>
+</div>
+
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" integrity="sha384-uTYyvsSSUZeaPhb5RbKlQa0zY/WpX/QHfvg2mczXyBQOpkWPEDy9lczyp+w7SKXu" crossorigin="anonymous"></script>
+<script>
+const $=s=>document.querySelector(s);
+const state={outing:"date",mood:"relax"};
+const hm=t=>{const[h,m]=t.split(":").map(Number);return h*60+m};
+const fmt=m=>{m=((m%1440)+1440)%1440;let h=Math.floor(m/60),mm=String(m%60).padStart(2,"0");const ap=h>=12?"PM":"AM";h=h%12||12;return `${h}:${mm} ${ap}`};
+const money=n=>"$"+Math.round(n);
+
+/* Sample stops. Hours: [open, close] in minutes, null = not found on the source page. */
+const H=(a,b)=>[hm(a),hm(b)];
+function templates(town,outing){
+  const girls=outing==="girls";
+  const spa = town==="Raleigh"
+    ? {name:"Tuina Spa",cat:"Foot massage",icon:"footprints",addr:"Litchfield Rd, Raleigh",dur:60,cost:40,hours:null,
+       hoursNote:"Reportedly open until 9:30 PM on Fridays",why:"Ends the night relaxed. Late hours make it a good last stop."}
+    : {name:"Foot massage studio",cat:"Foot massage",icon:"footprints",addr:`Downtown ${town}`,dur:60,cost:40,hours:null,
+       hoursNote:"Hours not listed on source",why:"A relaxed last stop after dinner."};
+  return {
+    relax:[
+      {name:girls?"Small-plates wine bar":"Farm-to-table bistro",cat:"Dinner",icon:"utensils",addr:`Downtown ${town}`,dur:90,cost:32,hours:H("11:30","22:00"),why:"Unhurried dinner first, while kitchens are open."},
+      spa,
+      {name:"Tea and dessert house",cat:"Dessert",icon:"cup-soda",addr:`Downtown ${town}`,dur:45,cost:9,hours:H("12:00","23:00"),why:"Something sweet nearby if there's time left."}
+    ],
+    creative:[
+      {name:"Pottery wheel class",cat:"Class",icon:"palette",addr:`Arts district, ${town}`,dur:120,cost:45,hours:H("10:00","21:00"),why:"Hands-on and easy to talk through together.",book:true},
+      {name:"Neighborhood cafe",cat:"Dinner",icon:"utensils",addr:`Downtown ${town}`,dur:60,cost:18,hours:H("08:00","21:00"),why:"Casual food between activities."},
+      {name:"Wreath-making workshop",cat:"Class",icon:"flower",addr:`Makers space, ${town}`,dur:90,cost:35,hours:H("13:00","20:00"),why:"Seasonal craft to take home.",book:true}
+    ],
+    foodie:[
+      {name:"Farmers market stroll",cat:"Market",icon:"carrot",addr:`${town} farmers market`,dur:60,cost:12,hours:H("07:00","13:00"),why:"Taste local produce and baked goods."},
+      {name:"Cooking class for two",cat:"Class",icon:"chef-hat",addr:`Kitchen studio, ${town}`,dur:120,cost:65,hours:H("11:00","21:00"),why:"Cook dinner together, then eat it.",book:true},
+      {name:"Dessert bar",cat:"Dessert",icon:"cake-slice",addr:`Downtown ${town}`,dur:45,cost:10,hours:H("12:00","23:00"),why:"Ends the day on something sweet."}
+    ],
+    fun:[
+      {name:"Vintage and thrift crawl",cat:"Shopping",icon:"shirt",addr:`Old town, ${town}`,dur:90,cost:20,hours:H("10:00","19:00"),why:"Browse a few shops on one walkable street."},
+      {name:"Soda fountain and sandwich shop",cat:"Lunch",icon:"sandwich",addr:`Main St, ${town}`,dur:60,cost:14,hours:H("11:00","20:00"),why:"Old-school stop that suits the old-town vibe."},
+      {name:"Live music or comedy show",cat:"Event",icon:"ticket",addr:`Venue in ${town}`,dur:120,cost:25,hours:H("19:00","23:30"),why:"Evening plan with ticket link.",ticket:true}
+    ],
+    allday:[
+      {name:"Farmers market and coffee",cat:"Market",icon:"carrot",addr:`${town} farmers market`,dur:75,cost:10,hours:H("07:00","13:00"),why:"Easy start to the morning."},
+      {name:"Old-town thrift walk",cat:"Shopping",icon:"shirt",addr:`Old town, ${town}`,dur:90,cost:20,hours:H("10:00","19:00"),why:"Wander and browse before lunch."},
+      {name:"Soda fountain lunch",cat:"Lunch",icon:"sandwich",addr:`Main St, ${town}`,dur:60,cost:14,hours:H("11:00","20:00"),why:"Cute lunch that matches the day."}
+    ]
+  };
+}
+const LOCALS={
+  relax:[{q:"Dinner then a foot rub is our go-to Friday. Book the massage before you sit down to eat.",s:"r/raleigh"},{q:"Cheap, clean, and they stay open later than most spas.",s:"TikTok · local food creator"}],
+  creative:[{q:"The intro wheel class is beginner friendly. Wear clothes you don't mind ruining.",s:"r/triangle"},{q:"Did a wreath workshop with my sister, the best $35 we spent all month.",s:"TikTok · Triangle weekends"}],
+  foodie:[{q:"Go to the market early. The good bread is gone by 10.",s:"r/raleigh"},{q:"The couples cooking class is basically dinner and a show.",s:"TikTok · NC eats"}],
+  fun:[{q:"Spend a Saturday on the old-town thrift strip, then grab a float at the soda fountain.",s:"r/triangle"},{q:"Small venues here have $15 to $25 shows most weekends.",s:"TikTok · local music"}]
+};
+
+function build(){
+  const town=$("#town").value, party=Math.max(1,+$("#party").value||1), budget=Math.max(1,+$("#budget").value||1);
+  const allDay=$("#allday").checked;
+  let t=hm(allDay?"09:00":$("#start").value||"18:00");
+  const end=allDay?hm("21:00"):t+Math.max(1,+$("#hours").value||1)*60;
+  const T=templates(town,state.outing);
+  const stops=allDay?[...T.allday,...T[state.mood]]:T[state.mood];
+  const kept=[],dropped=[];let spent=0;
+  for(const s of stops){
+    const st=t, en=t+s.dur;
+    if(en>end){dropped.push({...s,reason:"Didn't fit your time window"});continue}
+    if(s.hours && (st<s.hours[0]||en>s.hours[1])){dropped.push({...s,reason:`Closed at ${fmt(st)} (open ${fmt(s.hours[0])}–${fmt(s.hours[1])})`});continue}
+    const c=s.cost*party;
+    if(spent+c>budget){dropped.push({...s,reason:`Would go over budget by ${money(spent+c-budget)}`});continue}
+    spent+=c;kept.push({...s,st,en,total:c});t=en+15;
+  }
+  render({town,party,budget,spent,kept,dropped,allDay});
+}
+
+let current=null;
+function render(p){
+  current=p;
+  const dayName=$("#day").selectedOptions[0].text;
+  $("#plan-eyebrow").textContent=`${dayName} · ${p.town} · ${p.party} ${p.party>1?"people":"person"}`;
+  const moodName={relax:"Relax and unwind",creative:"Creative",foodie:"Foodie",fun:"Fun activity"}[state.mood];
+  $("#plan-title").textContent=`${state.outing==="date"?"Date night":"Girls' night out"}: ${moodName}${p.allDay?", all day":""}`;
+  $("#plan-vibe").textContent=p.kept.length?`${p.kept.length} stops, ${fmt(p.kept[0].st)} to ${fmt(p.kept[p.kept.length-1].en)}. Costs are estimates.`:"No stops fit. Try a different start time or a longer window.";
+  const pct=Math.min(100,p.spent/p.budget*100);
+  $("#bar-fill").style.width=pct+"%";$("#bar").classList.toggle("over",p.spent>p.budget);
+  $("#spent").textContent=`Estimated ${money(p.spent)} of ${money(p.budget)}`;
+  $("#left").textContent=`${money(Math.max(0,p.budget-p.spent))} left for gas, tax and tips`;
+  $("#timeline").innerHTML=p.kept.map(s=>{
+    const hours=s.hours
+      ?`<span class="pill ok"><i data-lucide="circle-check"></i>Open ${fmt(s.hours[0])}–${fmt(s.hours[1])}</span>`
+      :`<span class="pill warn"><i data-lucide="triangle-alert"></i>Confirm hours</span>`;
+    const book=s.ticket?`<a href="#" onclick="return false"><i data-lucide="ticket"></i>Tickets</a>`:`<a href="#" onclick="return false"><i data-lucide="calendar-check"></i>${s.book?"Book a spot":"Book or request a quote"}</a>`;
+    return `<li class="stop"><div class="time">${fmt(s.st)}<small>${s.dur} min</small></div>
+      <div class="card"><div class="card-top"><div><div class="cat"><i data-lucide="${s.icon}"></i>${s.cat}</div><h3>${s.name}</h3></div>
+      <div class="cost">${money(s.cost)}/person<br><span style="color:var(--muted);font-size:12px">${money(s.total)} total</span></div></div>
+      <div class="meta"><span><i data-lucide="map-pin"></i>${s.addr}</span>${hours}</div>
+      ${s.hoursNote?`<div class="note">${s.hoursNote}. Check the source before you go.</div>`:""}
+      <p class="why">${s.why}</p>
+      <div class="links"><a href="#" onclick="return false"><i data-lucide="external-link"></i>Source</a>${book}</div></div></li>`}).join("");
+  $("#dropped").innerHTML=p.dropped.length?`<div class="dropped"><strong>Left out by the checks</strong>${p.dropped.map(d=>`<span><span class="pill bad">${d.name}</span> ${d.reason}</span>`).join("")}</div>`:"";
+  $("#locals").innerHTML=LOCALS[state.mood].map(l=>`<div class="quote">"${l.q}"<span class="src"><i data-lucide="link"></i>${l.s} · sample quote</span></div>`).join("");
+  const text=planText(p);
+  $("#sms").href="sms:?&body="+encodeURIComponent(text);
+  $("#mail").href="mailto:?subject="+encodeURIComponent("Our Triangle day plan")+"&body="+encodeURIComponent(text);
+  renderRate();lucide.createIcons();
+}
+function planText(p){
+  return `${$("#plan-title").textContent} in ${p.town}\n`+p.kept.map(s=>`${fmt(s.st)} ${s.name} (${s.addr}) ~${money(s.cost)}/person${s.hours?"":" [confirm hours]"}`).join("\n")+`\nEstimated total ${money(p.spent)} of ${money(p.budget)}. Made with Triangle Day Builder.`;
+}
+
+/* Ratings, saved in this browser */
+const KEY="tdb-ratings";
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch{return{}}};
+const save=v=>{try{localStorage.setItem(KEY,JSON.stringify(v))}catch{}};
+function renderRate(){
+  const r=load();const box=$("#tab-rate");
+  if(!current||!current.kept.length){box.innerHTML=`<p class="note">Build a plan first, then rate each stop here after your day.</p>`;return}
+  box.innerHTML=`<p class="note">Everyone who went can rate each stop. Ratings are saved in this browser.</p>`+current.kept.map((s,i)=>{
+    const k=s.name,v=r[k]||{stars:0,note:""};
+    return `<div class="rate-item"><div><div class="cat"><i data-lucide="${s.icon}"></i>${s.cat}</div><strong>${s.name}</strong></div>
+      <div class="stars" role="radiogroup" aria-label="Rate ${s.name}">${[1,2,3,4,5].map(n=>`<button type="button" class="${n<=v.stars?"on":""}" data-k="${k}" data-n="${n}" aria-label="${n} star${n>1?"s":""}"><i data-lucide="star"></i></button>`).join("")}</div>
+      <textarea id="note-${i}" data-k="${k}" placeholder="How was it?">${v.note}</textarea></div>`}).join("")+`<div class="toast" id="rate-toast"></div>`;
+  lucide.createIcons();
+}
+$("#tab-rate").addEventListener("click",e=>{const b=e.target.closest(".stars button");if(!b)return;const r=load();r[b.dataset.k]={...(r[b.dataset.k]||{note:""}),stars:+b.dataset.n};save(r);renderRate();$("#rate-toast").textContent="Rating saved."});
+$("#tab-rate").addEventListener("input",e=>{if(e.target.tagName!=="TEXTAREA")return;const r=load();r[e.target.dataset.k]={...(r[e.target.dataset.k]||{stars:0}),note:e.target.value};save(r)});
+
+/* Controls */
+document.querySelectorAll(".seg").forEach(g=>g.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  g.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));state[g.dataset.group]=b.dataset.v;build()}));
+$("#form").addEventListener("submit",e=>{e.preventDefault();build()});
+["town","budget","party","day","start","hours","allday"].forEach(id=>$("#"+id).addEventListener("change",build));
+$("#allday").addEventListener("change",()=>{$("#hours").disabled=$("#start").disabled=$("#allday").checked});
+$("#surprise").addEventListener("click",()=>{
+  const moods=["relax","creative","foodie","fun"],m=moods[Math.floor(Math.random()*4)];
+  document.querySelectorAll('[data-group="mood"] button').forEach(x=>x.setAttribute("aria-pressed",x.dataset.v===m));state.mood=m;
+  const towns=[...$("#town").options];$("#town").value=towns[Math.floor(Math.random()*towns.length)].value;
+  $("#allday").checked=Math.random()<.4;$("#allday").dispatchEvent(new Event("change"));build();
+});
+$("#copy").addEventListener("click",()=>{const t=planText(current);
+  navigator.clipboard.writeText(t).then(()=>$("#toast").textContent="Plan copied. Paste it into a text or email.")
+  .catch(()=>{$("#toast").textContent="Copy isn't allowed here. Use Text it or Email it instead."})});
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b));
+  $("#tab-plan").hidden=b.dataset.tab!=="plan";$("#tab-rate").hidden=b.dataset.tab!=="rate";
+  $("#tab-plan").style.display=b.dataset.tab==="plan"?"flex":"none";}));
+build();
+</script>

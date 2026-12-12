@@ -1,0 +1,212 @@
+{
+  "params": {
+    "town": "Raleigh",
+    "outing": "date",
+    "mood": "relax",
+    "theme": "",
+    "budget": 150,
+    "party": 2,
+    "date": "2026-12-18",
+    "start": "18:00",
+    "hours": 4.0,
+    "all_day": false,
+    "end": "22:00"
+  },
+  "title": "Date night in Raleigh",
+  "vibe": "Relax and unwind \u00b7 2 stops \u00b7 about $150 for 2",
+  "stops": [
+    {
+      "start": "18:00",
+      "end": "19:30",
+      "name": "Margaux\u2019s Restaurant",
+      "category": "dinner",
+      "category_label": "Dinner",
+      "icon": "restaurant",
+      "address": null,
+      "hours_open": null,
+      "hours_close": null,
+      "hours_status": "confirm",
+      "hours_snippet": null,
+      "hours_url": null,
+      "est_cost_per_person": 35,
+      "cost_note": "No price on the source; typical estimate.",
+      "total_cost": 70,
+      "why": "Placed at dinner time. Found in a local guide on margauxsrestaurant.com.",
+      "color": "#E4572E",
+      "description": "1. Margaux\u2019s Restaurant Best For: Romantic charm with a menu that never repeats itself Tucked into North Raleigh\u2019s Brennan Station, Margaux\u2019s has been the Triangle\u2019s go-to destination for date night since 1992. Chef de C",
+      "source_url": "https://margauxsrestaurant.com/top-upscale-restaurants-raleigh-nc-date-night",
+      "own_site": false,
+      "booking_url": null
+    },
+    {
+      "start": "19:45",
+      "end": "20:45",
+      "name": "Foot Relaxation Spa",
+      "category": "relax",
+      "category_label": "Spa and foot massage",
+      "icon": "spa",
+      "address": "8111 Creedmoor Rd Ste 145, Raleigh, NC",
+      "hours_open": null,
+      "hours_close": null,
+      "hours_status": "confirm",
+      "hours_snippet": null,
+      "hours_url": null,
+      "est_cost_per_person": 40,
+      "cost_note": "No price on the source; typical estimate.",
+      "total_cost": 80,
+      "why": "",
+      "color": "#1FA39A",
+      "description": "8111 Creedmoor Rd Ste 145, Raleigh, NC(919) 615-1010 FOOT MASSAGE SPABrennan Station, Raleigh Book Your Escape Find Us # Contact & Location We'd love to hear from you. Visit us, call, or send a message. ### Visit Us 8111",
+      "source_url": "https://www.footmassagespa.net/contact",
+      "own_site": true,
+      "booking_url": "https://www.footmassagespa.net/contact",
+      "lat": 35.8987266,
+      "lon": -78.6829732
+    }
+  ],
+  "total": 150,
+  "gaps": [],
+  "missing": [
+    {
+      "label": "Dessert and tea",
+      "reason": "with the other stops, even the cheapest option (about $9/person) would go over your budget",
+      "options": [
+        "Tea Rooms"
+      ]
+    }
+  ],
+  "locals_say": [
+    {
+      "title": "Pilates & Plunge Date Night in Raleigh | TikTok",
+      "quote": "The class was definitely challenging and getting your coordination on the trampoline takes some getting used to but it\u2019s such a great way to switch up your workout routine. honestly, I\u2019d 100% do it again! If you\u2019ve been looking for a way to",
+      "url": "https://www.tiktok.com/@shannntalll/video/7573797257212988685"
+    },
+    {
+      "title": "Unlimited Play every weekday from Open - Noon for $15 per person!! Tha... | TikTok",
+      "quote": "829 \u00b72025-7-21 4 smooth spots near Raleigh, NC to vibe, dine, and unwind \ud83c\udf7d\ufe0f \ud83d\udccd Good Mornings \u2013 Raleigh, NC \ud83d\udccd Wong\u2019s Taco \u2013 Raleigh, NC \ud83d\udccd Raleigh Crab House \u2013 Raleigh, NC \ud83d\udccd Ash & Dill \u2013 Wendell, NC From brunch to bold tacos, you will find som",
+      "url": "https://www.tiktok.com/@everydayfoodandfun/video/7507282342818417951"
+    },
+    {
+      "title": "Honey Pot Raleigh Nc | TikTok",
+      "quote": "# Honey Pot Raleigh Nc Image 4: 501 Likes, 96 Comments. TikTok video from emmakateosley (@emmakateosley): Discover Big Cat in Raleigh \u2014 quirky interior, shareable menu, top picks like pork belly and kale salad. Perfect for patio date nights",
+      "url": "https://www.tiktok.com/discover/honey-pot-raleigh-nc"
+    },
+    {
+      "title": "Raleigh Nc Nature Walk with Hanging Bridge | TikTok",
+      "quote": "# Raleigh Nc Nature Walk with Hanging Bridge Perfect for fall. \ud83d\udccd WRAL Azalea Gardens | Raleigh, NC #carolinabucketlist #northcarolina #thingstodoinraleigh #raleighnc #visitnc\" 705 Looking for a quiet fall escape in Raleigh? \ud83c\udf42 The WRAL Azale",
+      "url": "https://www.tiktok.com/discover/raleigh-nc-nature-walk-with-hanging-bridge"
+    }
+  ],
+  "candidates": {
+    "lunch": [
+      {
+        "name": "Goodnight Raleigh",
+        "score": 8,
+        "url": "http://goodnightraleigh.com/2008/08/remembering-the-raleigh-sandwich-shop"
+      },
+      {
+        "name": "Big Ed\u2019s\u00a0City Market",
+        "score": 7,
+        "url": "https://thisisraleigh.com/lunch-in-raleigh"
+      },
+      {
+        "name": "Beasley\u2019s Chicken + Honey",
+        "score": 4,
+        "url": "https://thisisraleigh.com/lunch-in-raleigh"
+      },
+      {
+        "name": "Parkside Restaurant",
+        "score": 4,
+        "url": "https://thisisraleigh.com/lunch-in-raleigh"
+      },
+      {
+        "name": "The Big Easy",
+        "score": 4,
+        "url": "https://thisisraleigh.com/lunch-in-raleigh"
+      },
+      {
+        "name": "MoJoe\u2019s\u00a0Burgers",
+        "score": 4,
+        "url": "https://thisisraleigh.com/lunch-in-raleigh"
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Mood",
+        "score": 7,
+        "url": "https://imfixintoblog.com/raleigh-date-night"
+      },
+      {
+        "name": "Margaux\u2019s Restaurant",
+        "score": 2,
+        "url": "https://margauxsrestaurant.com/top-upscale-restaurants-raleigh-nc-date-night"
+      },
+      {
+        "name": "Jolie",
+        "score": 2,
+        "url": "https://margauxsrestaurant.com/top-upscale-restaurants-raleigh-nc-date-night"
+      },
+      {
+        "name": "The Angus Barn",
+        "score": 2,
+        "url": "https://margauxsrestaurant.com/top-upscale-restaurants-raleigh-nc-date-night"
+      },
+      {
+        "name": "Vinnie\u2019s Steakhouse and Tavern",
+        "score": 2,
+        "url": "https://margauxsrestaurant.com/top-upscale-restaurants-raleigh-nc-date-night"
+      },
+      {
+        "name": "Cortez",
+        "score": 2,
+        "url": "https://nceatandplay.com/eat/date-night-restaurants-in-the-triangle-raleigh-surrounding"
+      }
+    ],
+    "relax": [
+      {
+        "name": "Lafayette Village Raleigh Shop, Work, & Dine in Raleigh North Carolina",
+        "score": 10,
+        "url": "https://lafayettevillageraleigh.com/directory/love-nails"
+      },
+      {
+        "name": "Foot Relaxation Spa",
+        "score": 7,
+        "url": "https://www.footmassagespa.net/contact"
+      },
+      {
+        "name": "Swedish Massage 55min",
+        "score": 3,
+        "url": "https://sunrisebodycareraleigh.onbuildhealth.com"
+      },
+      {
+        "name": "Deep Tissue Massage 55min",
+        "score": 3,
+        "url": "https://sunrisebodycareraleigh.onbuildhealth.com"
+      },
+      {
+        "name": "Foot Massage 55min",
+        "score": 3,
+        "url": "https://sunrisebodycareraleigh.onbuildhealth.com"
+      },
+      {
+        "name": "Services",
+        "score": 2,
+        "url": "https://sunrisebodycareraleigh.onbuildhealth.com"
+      }
+    ],
+    "dessert": [
+      {
+        "name": "Tea Rooms",
+        "score": 7,
+        "url": "https://www.tearooms.org/us/north-carolina/raleigh/heights-house-afternoon-tea"
+      }
+    ]
+  },
+  "stats": {
+    "searches": 0,
+    "credits": 0,
+    "cache_hits": 7
+  },
+  "engine": "Tavily search + plain-code planner",
+  "made_at": "2026-12-12T13:53:49"
+}

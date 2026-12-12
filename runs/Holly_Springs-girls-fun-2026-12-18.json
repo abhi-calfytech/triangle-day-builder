@@ -1,0 +1,209 @@
+{
+  "params": {
+    "town": "Holly Springs",
+    "outing": "girls",
+    "mood": "fun",
+    "theme": "Farmers market + lunch",
+    "budget": 150,
+    "party": 2,
+    "date": "2026-12-18",
+    "start": "18:00",
+    "hours": 4.0,
+    "all_day": false,
+    "end": "22:00"
+  },
+  "title": "Girls' night out in Holly Springs",
+  "vibe": "Fun activity \u00b7 Farmers market + lunch \u00b7 2 stops \u00b7 about $100 for 2",
+  "stops": [
+    {
+      "start": "18:00",
+      "end": "19:30",
+      "name": "Plato's Closet",
+      "category": "shopping",
+      "category_label": "Thrift and vintage",
+      "icon": "shopping_bag",
+      "address": "7232 GB Alford Hwy",
+      "hours_open": null,
+      "hours_close": null,
+      "hours_status": "confirm",
+      "hours_snippet": null,
+      "hours_url": null,
+      "est_cost_per_person": 25,
+      "cost_note": "No price on the source; typical estimate.",
+      "total_cost": 50,
+      "why": "",
+      "color": "#A8763E",
+      "description": "We buy and sell trendy thrift and resale styles \u2026 7232 GB Alford Hwy Holly Springs, NC 27540 Get Directions 919-285-2427. Hours Sunday: 11:00 AM-6:00 PM Monday",
+      "source_url": "https://platoscloset.com/locations/holly-springs-nc",
+      "own_site": true,
+      "booking_url": "https://platoscloset.com/locations/holly-springs-nc",
+      "lat": 35.6459458,
+      "lon": -78.8432831
+    },
+    {
+      "start": "19:45",
+      "end": "21:15",
+      "name": "Pinned in Holly Springstoday",
+      "category": "activity",
+      "category_label": "Fun activity",
+      "icon": "sports_esports",
+      "address": "115 Falls Village Dr",
+      "hours_open": null,
+      "hours_close": null,
+      "hours_status": "confirm",
+      "hours_snippet": null,
+      "hours_url": null,
+      "est_cost_per_person": 25,
+      "cost_note": "Price found on the source page.",
+      "total_cost": 50,
+      "why": "Found in a local guide on baselocal.com.",
+      "color": "#2F80ED",
+      "description": "Pinned in Holly Springstoday This spot is open today. Two pinned places a day in Holly Springs \u2014 $10 here, $25 adds the newsletter. List your business \u2192 /advertise/ Paid placements are always marked. Entertainment\u00b7 56pla",
+      "source_url": "https://baselocal.com/nc/holly-springs/best/entertainment",
+      "own_site": false,
+      "booking_url": null
+    }
+  ],
+  "total": 100,
+  "gaps": [],
+  "missing": [
+    {
+      "label": "Farmers market",
+      "reason": "nothing found is open during your time window",
+      "options": [
+        "Holly Springs Farmers Market",
+        "Local Hens",
+        "You can find us at"
+      ]
+    },
+    {
+      "label": "Lunch",
+      "reason": "nothing found is open during your time window",
+      "options": [
+        "Apple Maps",
+        "Sandwiches",
+        "Sides"
+      ]
+    },
+    {
+      "label": "Live event",
+      "reason": "nothing suitable came up in the search",
+      "options": []
+    }
+  ],
+  "locals_say": [
+    {
+      "title": "Exploring Pimento Tea Room in Holly Springs, NC | TikTok",
+      "quote": "A major go-to spot for family activities in Holly Springs! If ... Perfect for kids or even a fun date night. The owners were so kind",
+      "url": "https://www.tiktok.com/@kimmie.manning/video/7485335984909864222"
+    },
+    {
+      "title": "Date Night Ideas in Holly Springs Nc - TikTok",
+      "quote": "Go check out this new spot in Holly Springs - coffee, beer/wine and all the Legos! Max was begging to go back the next morning so much fun",
+      "url": "https://www.tiktok.com/discover/date-night-ideas-in-holly-springs-nc"
+    },
+    {
+      "title": "Exploring Bass Lake Park in Holly Springs, NC - TikTok",
+      "quote": "... Activities, Lakeside Adventure. This is an AI-generated summary ... Fun Things To Do In Raleigh NC. raleigh north carolina. Things To Do",
+      "url": "https://www.tiktok.com/@relocatingtoraleigh/video/7156193298644733230"
+    },
+    {
+      "title": "Holly Springs Influencer | TikTok",
+      "quote": "Discover the magic of Nightingale Rooftop in Holly Springs! Enjoy Southern-inspired dishes, cocktails, and stunning views. 26 Likes, 7 Comments.",
+      "url": "https://www.tiktok.com/discover/holly-springs-influencer"
+    }
+  ],
+  "candidates": {
+    "market": [
+      {
+        "name": "Holly Springs Farmers Market",
+        "score": 7,
+        "url": "https://www.hsfarmersmarket.com"
+      },
+      {
+        "name": "Local Hens",
+        "score": 5,
+        "url": "https://localhens.com/farms/holly-springs-farmers-market"
+      },
+      {
+        "name": "You can find us at",
+        "score": 4,
+        "url": "https://localharvest.org/holly-springs-farmers-market-M20509"
+      },
+      {
+        "name": "Knightdale",
+        "score": 2,
+        "url": "https://www.wake.gov/departments-government/health-human-services/programs-assistance/food-and-nutrition-services/shop-farmers-market"
+      },
+      {
+        "name": "Morrisville",
+        "score": 2,
+        "url": "https://www.wake.gov/departments-government/health-human-services/programs-assistance/food-and-nutrition-services/shop-farmers-market"
+      },
+      {
+        "name": "Wake Forest",
+        "score": 2,
+        "url": "https://www.wake.gov/departments-government/health-human-services/programs-assistance/food-and-nutrition-services/shop-farmers-market"
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Apple Maps",
+        "score": 5,
+        "url": "https://maps.apple.com/place?place-id=IF0C85A0B6FDDF900"
+      },
+      {
+        "name": "Sandwiches",
+        "score": 0,
+        "url": "https://postmates.com/store/corbetts-burgers-%26-soda-bar-holly-springs/SteJxekIUJqcEXZsLwmBDA"
+      },
+      {
+        "name": "Sides",
+        "score": 0,
+        "url": "https://postmates.com/store/corbetts-burgers-%26-soda-bar-holly-springs/SteJxekIUJqcEXZsLwmBDA"
+      },
+      {
+        "name": "Browse",
+        "score": 0,
+        "url": "https://www.yellowpages.com/holly-springs-nc/sandwich-shops"
+      }
+    ],
+    "activity": [
+      {
+        "name": "Pinned in Holly Springstoday",
+        "score": 5,
+        "url": "https://baselocal.com/nc/holly-springs/best/entertainment"
+      },
+      {
+        "name": "Holly Springs Farmers Market 9-noon",
+        "score": 2,
+        "url": "https://hollyspringsnc.gov/calendar.aspx?PREVIEW=YES&EID=11061"
+      },
+      {
+        "name": "Black Expressions 2026",
+        "score": 0,
+        "url": "https://hollyspringsnc.gov/calendar.aspx?PREVIEW=YES&EID=11067"
+      }
+    ],
+    "event": [],
+    "shopping": [
+      {
+        "name": "Plato's Closet",
+        "score": 5,
+        "url": "https://platoscloset.com/locations/holly-springs-nc"
+      },
+      {
+        "name": "Thrift Stores In Holly Springs, NC",
+        "score": 4,
+        "url": "https://findthrift.com/store-list/NC/Holly_Springs"
+      }
+    ]
+  },
+  "stats": {
+    "searches": 8,
+    "credits": 8,
+    "cache_hits": 0
+  },
+  "engine": "Tavily search + plain-code planner",
+  "made_at": "2026-12-12T13:57:47"
+}

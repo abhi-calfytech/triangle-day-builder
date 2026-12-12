@@ -1,0 +1,189 @@
+{
+  "params": {
+    "town": "Chapel Hill",
+    "outing": "girls",
+    "mood": "fun",
+    "theme": "",
+    "budget": 240,
+    "party": 4,
+    "date": "2026-12-19",
+    "start": "11:00",
+    "hours": 6.0,
+    "all_day": false,
+    "end": "17:00"
+  },
+  "title": "Girls' night out in Chapel Hill",
+  "vibe": "Fun activity \u00b7 2 stops \u00b7 about $144 for 4",
+  "stops": [
+    {
+      "start": "11:00",
+      "end": "12:30",
+      "name": "Chapel Thrill Escapes",
+      "category": "activity",
+      "category_label": "Fun activity",
+      "icon": "sports_esports",
+      "address": null,
+      "hours_open": "10:00",
+      "hours_close": "15:00",
+      "hours_status": "verified",
+      "hours_snippet": "Sat, 10 am - 3 pm",
+      "hours_url": "https://www.visitchapelhill.org/listing/chapel-thrill-escapes/3818",
+      "est_cost_per_person": 20,
+      "cost_note": "No price on the source; typical estimate.",
+      "total_cost": 80,
+      "why": "Open 10:00 AM to 3:00 PM on Saturday, per its page.",
+      "color": "#2F80ED",
+      "description": "About Our Team Advisors Partners Press Rooms The Morehead Odyssey By students, for students. Scroll # Chapel Thrill Escapes ### The first escape room built by students, for students ### Chapel Thrill Escapes is a nonprof",
+      "source_url": "https://chapelthrillescapes.com/home-impact",
+      "own_site": true,
+      "booking_url": "https://chapelthrillescapes.com/home-impact"
+    },
+    {
+      "start": "13:00",
+      "end": "14:30",
+      "name": "Rumors",
+      "category": "shopping",
+      "category_label": "Thrift and vintage",
+      "icon": "shopping_bag",
+      "address": "106 C. North Graham Street",
+      "hours_open": "13:00",
+      "hours_close": "17:00",
+      "hours_status": "confirm",
+      "hours_snippet": "The store will be opening online from 1-5 p.m.",
+      "hours_url": "https://localwiki.org/ch/Rumors_Boutique",
+      "est_cost_per_person": 16,
+      "cost_note": "Price found on the source page.",
+      "total_cost": 64,
+      "why": "Page lists 1:00 PM to 5:00 PM without naming the day, so confirm. Found in a local guide on dailytarheel.com.",
+      "color": "#A8763E",
+      "description": "Rumors \u2014 Chapel Hill Located conveniently just off of Franklin Street, Rumors feels like walking into my dream closet. Cool indie rock played on the speakers and adorable pieces of clothing hung like art on the walls. Ru",
+      "source_url": "https://www.dailytarheel.com/article/lifestyle-thrift-review-style-2026-20260311",
+      "own_site": false,
+      "booking_url": null,
+      "lat": 35.9104835,
+      "lon": -79.0645667
+    }
+  ],
+  "total": 144,
+  "gaps": [],
+  "missing": [
+    {
+      "label": "A meal",
+      "reason": "nothing found is open during your time window",
+      "options": [
+        "Il Palio",
+        "Hawkers Asian Street Food",
+        "Bartaco Chapel Hill"
+      ]
+    },
+    {
+      "label": "Live event",
+      "reason": "nothing suitable came up in the search",
+      "options": []
+    }
+  ],
+  "locals_say": [
+    {
+      "title": "Chapel Hill Date Ideas | TikTok",
+      "quote": "TikTok Log in TikTok Search For You Explore Following LIVE Upload Profile More Log in \u00a9 2026 TikTok Log in Log in # Chapel Hill Date Ideas Discover unique date ideas in Chapel Hill, from crafting at Koala Craft to enjoying ice cream at Mapl",
+      "url": "https://www.tiktok.com/discover/chapel-hill-date-ideas"
+    },
+    {
+      "title": "Unc Wellness Center Cary | TikTok",
+      "quote": "# Unc Wellness Center Cary ## Discover videos related to Unc Wellness Center Cary on TikTok. Join us for a perfect fall day with friends at the pumpkin patch, featuring delicious gluten-free treats and fun activities! #fall #unc #wellness #",
+      "url": "https://www.tiktok.com/discover/unc-wellness-center-cary"
+    },
+    {
+      "title": "Unc Chapel Hill St Patricks | TikTok",
+      "quote": "From electrifying basketball games at the University of North Carolina (UNC) to thrilling football matches, there's never a dull moment. Explore the local coffee scene by savoring artisanal espressos and indulgent espresso martinis at some ",
+      "url": "https://www.tiktok.com/discover/unc-chapel-hill-st-patricks"
+    },
+    {
+      "title": "Fall Craft Ideas for a Fun Girls Night | TikTok",
+      "quote": "TikTok #### Company #### Program #### Terms & Policies \u00a9 2026 TikTok We're having trouble playing this video. Please refresh and try again. mel.part \u00b7 1-5 Replying to @Mel | crafty mom \ud83e\uddf5\u2728 part two of my 2025 crafts. Highlights of this round",
+      "url": "https://www.tiktok.com/@juliabooliyah/video/7550875973718117687"
+    }
+  ],
+  "candidates": {
+    "activity": [
+      {
+        "name": "Chapel Thrill Escapes",
+        "score": 6,
+        "url": "https://chapelthrillescapes.com/home-impact"
+      }
+    ],
+    "lunch": [],
+    "dinner": [
+      {
+        "name": "Il Palio",
+        "score": 4,
+        "url": "https://girleatsworld.curious-notions.net/best-restaurants-chapel-hill"
+      },
+      {
+        "name": "Hawkers Asian Street Food",
+        "score": 4,
+        "url": "https://girleatsworld.curious-notions.net/best-restaurants-chapel-hill"
+      },
+      {
+        "name": "Bartaco Chapel Hill",
+        "score": 4,
+        "url": "https://indyweek.com/guides/finder/finder-2019-guide-to-chapel-hill"
+      },
+      {
+        "name": "Morehead Planetarium and Science Center",
+        "score": 2,
+        "url": "https://indyweek.com/guides/finder/finder-2019-guide-to-chapel-hill"
+      },
+      {
+        "name": "Benny Capella\u2019s",
+        "score": 2,
+        "url": "https://indyweek.com/guides/finder/finder-2019-guide-to-chapel-hill"
+      },
+      {
+        "name": "Breadmen\u2019s",
+        "score": 2,
+        "url": "https://indyweek.com/guides/finder/finder-2019-guide-to-chapel-hill"
+      }
+    ],
+    "event": [],
+    "shopping": [
+      {
+        "name": "Rumors",
+        "score": 4,
+        "url": "https://www.dailytarheel.com/article/lifestyle-thrift-review-style-2026-20260311"
+      },
+      {
+        "name": "Extraordinary Thrift Store",
+        "score": 1,
+        "url": "https://www.dailytarheel.com/article/lifestyle-thrift-review-style-2026-20260311"
+      },
+      {
+        "name": "The Cheshire Cat",
+        "score": 0,
+        "url": "https://wknc.org/2021/01/25/top-second-hand-stores-in-the-triangle"
+      },
+      {
+        "name": "Father & Son",
+        "score": 0,
+        "url": "https://wknc.org/2021/01/25/top-second-hand-stores-in-the-triangle"
+      },
+      {
+        "name": "Reader\u2019s Corner",
+        "score": 0,
+        "url": "https://wknc.org/2021/01/25/top-second-hand-stores-in-the-triangle"
+      },
+      {
+        "name": "The Scrap Exchange",
+        "score": -3,
+        "url": "https://www.dailytarheel.com/article/lifestyle-thrift-review-style-2026-20260311"
+      }
+    ]
+  },
+  "stats": {
+    "searches": 0,
+    "credits": 0,
+    "cache_hits": 8
+  },
+  "engine": "Tavily search + plain-code planner",
+  "made_at": "2026-12-12T13:53:51"
+}

@@ -1,0 +1,241 @@
+{
+  "params": {
+    "town": "Durham",
+    "outing": "girls",
+    "mood": "creative",
+    "theme": "Pottery or wreath-making class",
+    "budget": 180,
+    "party": 3,
+    "date": "2026-12-19",
+    "start": "14:00",
+    "hours": 5.0,
+    "all_day": false,
+    "end": "19:00"
+  },
+  "title": "Girls' night out in Durham",
+  "vibe": "Creative \u00b7 Pottery or wreath-making class \u00b7 2 stops \u00b7 about $165 for 3",
+  "stops": [
+    {
+      "start": "14:00",
+      "end": "15:00",
+      "name": "Firehouse Subs Duke",
+      "category": "lunch",
+      "category_label": "Lunch",
+      "icon": "lunch_dining",
+      "address": "2608 Erwin Rd Ste 128, Durham, NC 27705",
+      "hours_open": "10:00",
+      "hours_close": "21:00",
+      "hours_status": "verified",
+      "hours_snippet": "Saturday 10:00 AM - 09:00 PM",
+      "hours_url": "https://firehouse-subs-duke.menufyy.com",
+      "est_cost_per_person": 10,
+      "cost_note": "Price found on the source page.",
+      "total_cost": 30,
+      "why": "Open 10:00 AM to 9:00 PM on Saturday, per its page. Placed at lunch time.",
+      "color": "#E09F1F",
+      "description": "View photos View photos # Firehouse Subs Duke - Sandwich Shops in Durham, North Carolina Discover Firehouse Subs Duke in Durham, NC, where mouthwatering sandwiches and fresh salads meet exceptional service. Try favorites",
+      "source_url": "https://firehouse-subs-duke.menufyy.com",
+      "own_site": true,
+      "booking_url": "https://firehouse-subs-duke.menufyy.com",
+      "lat": 36.0091799,
+      "lon": -78.9452343
+    },
+    {
+      "start": "15:15",
+      "end": "17:15",
+      "name": "Kiln Fire",
+      "category": "class",
+      "category_label": "Creative class",
+      "icon": "palette",
+      "address": "700 Sycamore Rd",
+      "hours_open": null,
+      "hours_close": null,
+      "hours_status": "confirm",
+      "hours_snippet": null,
+      "hours_url": null,
+      "est_cost_per_person": 45,
+      "cost_note": "No price on the source; typical estimate.",
+      "total_cost": 135,
+      "why": "",
+      "color": "#7A5CFA",
+      "description": "Log in # Raleigh / Durham, NC Pottery Classes Welcome to the Kiln Fire pottery class directory: unleash your creativity in Raleigh / Durham, NC, NC! If you're a passionate art lover or simply curious about exploring the ",
+      "source_url": "https://kilnfire.com/pottery-classes/raleigh",
+      "own_site": true,
+      "booking_url": "https://kilnfire.com/pottery-classes/raleigh",
+      "lat": 36.0232529,
+      "lon": -78.9743817
+    }
+  ],
+  "total": 165,
+  "gaps": [],
+  "missing": [
+    {
+      "label": "Dessert and tea",
+      "reason": "with the other stops, even the cheapest option (about $9/person) would go over your budget",
+      "options": [
+        "THE SWEET TEA CAFE",
+        "The Umstead Hotel and Spa",
+        "PRESS Coffee Cr\u00eapes Cocktails"
+      ]
+    }
+  ],
+  "locals_say": [
+    {
+      "title": "Monica | NC Content Creator on TikTok",
+      "quote": "# A little self-care, networking, and glow-up magic\u2026 Had the best time a... / Spa / TikTok Had the best time attending Influencer Night at @Oak and Glow MedSpa in downtown Durham! From the beautiful space to meeting amazing local creators a",
+      "url": "https://www.tiktok.com/@bullcity_chick/video/7647207251635211533"
+    },
+    {
+      "title": "Girls Night Theme Outfit Ideas | TikTok",
+      "quote": "Log in Log in # Girls Night Theme Outfit Ideas Discover videos related to Girls Night Theme Outfit Ideas on TikTok. ## Discover videos related to Girls Night Theme Outfit Ideas on TikTok. Last updated 2026-08-31 Image 1: 1790 Likes, 33 Comm",
+      "url": "https://www.tiktok.com/discover/girls-night-theme-outfit-ideas?lang=en"
+    },
+    {
+      "title": "https://www.tiktok.com/discover/girls-night-ideas-books",
+      "quote": "Your sign to have a book bedazzling night with your friends (or friend) this was so much fun! Got the idea from @oliviahakes \ud83d\udc95\ud83d\udcda #girlsnight #DIY #BookTok #creative #fyp #bedazzled #book Transform Your Night with a Book Bedazzling Party. Hos",
+      "url": "https://www.tiktok.com/discover/girls-night-ideas-books"
+    },
+    {
+      "title": "Vision Board Ideas for Ladies Night | TikTok",
+      "quote": "TikTok #### Company #### Program #### Terms & Policies \u00a9 2026 TikTok # Vision Board Ideas for Ladies Night Discover fun vision board ideas for a memorable girls' night in! Gather your friends and explore creative ways to set goals together.",
+      "url": "https://www.tiktok.com/discover/vision-board-ideas-for-ladies-night"
+    }
+  ],
+  "candidates": {
+    "class": [
+      {
+        "name": "Kiln Fire",
+        "score": 5,
+        "url": "https://kilnfire.com/pottery-classes/raleigh"
+      },
+      {
+        "name": "DSSOLVR Durham",
+        "score": 4,
+        "url": "https://www.eventbrite.com/e/deck-the-halls-wreath-making-class-tickets-2001094618873"
+      },
+      {
+        "name": "DAC Clay Studio",
+        "score": 4,
+        "url": "https://familyvacationsus.com/these-north-carolina-pottery-workshops-turn-a-simple-afternoon-into-a-creative-escape"
+      },
+      {
+        "name": "The Pottery Piazza",
+        "score": 4,
+        "url": "https://www.thepotterypiazza.net/adult-pottery-painting-class"
+      },
+      {
+        "name": "Delores Pottery",
+        "score": 2,
+        "url": "https://familyvacationsus.com/these-north-carolina-pottery-workshops-turn-a-simple-afternoon-into-a-creative-escape"
+      },
+      {
+        "name": "Frickery Frackery Pottery",
+        "score": 2,
+        "url": "https://familyvacationsus.com/these-north-carolina-pottery-workshops-turn-a-simple-afternoon-into-a-creative-escape"
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Firehouse Subs Duke",
+        "score": 11,
+        "url": "https://firehouse-subs-duke.menufyy.com"
+      },
+      {
+        "name": "Toast",
+        "score": 4,
+        "url": "https://northcarolinatravelguides.com/lunch-in-durham-nc"
+      },
+      {
+        "name": "Alimentari at Mothers & Sons",
+        "score": 4,
+        "url": "https://northcarolinatravelguides.com/lunch-in-durham-nc"
+      },
+      {
+        "name": "M Kokko",
+        "score": 4,
+        "url": "https://northcarolinatravelguides.com/lunch-in-durham-nc"
+      },
+      {
+        "name": "Guglhupf",
+        "score": 4,
+        "url": "https://northcarolinatravelguides.com/lunch-in-durham-nc"
+      },
+      {
+        "name": "GRUB Durham",
+        "score": 4,
+        "url": "https://northcarolinatravelguides.com/lunch-in-durham-nc"
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Counting House",
+        "score": 4,
+        "url": "https://raleighrealty.com/blog/best-restaurants-downtown-durham"
+      },
+      {
+        "name": "Dames Chicken and Waffles",
+        "score": 4,
+        "url": "https://raleighrealty.com/blog/best-restaurants-downtown-durham"
+      },
+      {
+        "name": "Pizzeria Toro",
+        "score": 4,
+        "url": "https://raleighrealty.com/blog/best-restaurants-downtown-durham"
+      },
+      {
+        "name": "NanaSteak",
+        "score": 4,
+        "url": "https://raleighrealty.com/blog/best-restaurants-downtown-durham"
+      },
+      {
+        "name": "Guasaca South American Grill",
+        "score": 4,
+        "url": "https://raleighrealty.com/blog/best-restaurants-downtown-durham"
+      },
+      {
+        "name": "Mateo Bar de Tapas",
+        "score": 4,
+        "url": "https://raleighrealty.com/blog/best-restaurants-downtown-durham"
+      }
+    ],
+    "dessert": [
+      {
+        "name": "THE SWEET TEA CAFE",
+        "score": 4,
+        "url": "https://afternoonteaing.com/afternoon-tea-durham-nc"
+      },
+      {
+        "name": "The Umstead Hotel and Spa",
+        "score": 4,
+        "url": "https://afternoonteaing.com/afternoon-tea-durham-nc"
+      },
+      {
+        "name": "PRESS Coffee Cr\u00eapes Cocktails",
+        "score": 4,
+        "url": "https://afternoonteaing.com/afternoon-tea-durham-nc"
+      },
+      {
+        "name": "Pioneers",
+        "score": 4,
+        "url": "https://afternoonteaing.com/afternoon-tea-durham-nc"
+      },
+      {
+        "name": "Cocoa Cinnamon",
+        "score": 4,
+        "url": "https://afternoonteaing.com/afternoon-tea-durham-nc"
+      },
+      {
+        "name": "Guglhupf Restaurant",
+        "score": 4,
+        "url": "https://afternoonteaing.com/afternoon-tea-durham-nc"
+      }
+    ]
+  },
+  "stats": {
+    "searches": 0,
+    "credits": 0,
+    "cache_hits": 6
+  },
+  "engine": "Tavily search + plain-code planner",
+  "made_at": "2026-12-12T13:53:51"
+}

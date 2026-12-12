@@ -1,0 +1,216 @@
+{
+  "params": {
+    "town": "Cary",
+    "outing": "date",
+    "mood": "foodie",
+    "theme": "",
+    "budget": 200,
+    "party": 2,
+    "date": "2026-12-19",
+    "start": "09:00",
+    "hours": 4,
+    "all_day": true,
+    "end": "21:30"
+  },
+  "title": "Date night in Cary",
+  "vibe": "Foodie \u00b7 3 stops \u00b7 about $196 for 2",
+  "stops": [
+    {
+      "start": "09:00",
+      "end": "10:15",
+      "name": "Cary Downtown Farmers Market",
+      "category": "market",
+      "category_label": "Farmers market",
+      "icon": "storefront",
+      "address": "160 E. Park St",
+      "hours_open": "08:00",
+      "hours_close": "12:00",
+      "hours_status": "verified",
+      "hours_snippet": "Open on Saturdays from 8 am to 12 pm (seasonal, check for updates).",
+      "hours_url": "https://tableandtwine.com/blogs/blog/farmers-markets-raleigh",
+      "est_cost_per_person": 12,
+      "cost_note": "No price on the source; typical estimate.",
+      "total_cost": 24,
+      "why": "Open 8:00 AM to 12:00 PM on Saturday, per its page.",
+      "color": "#4E9F45",
+      "description": "CaryFarmersMarket_logoCary Downtown Farmers MarketCaryFarmersMarket_logoCaryFarmersMarket_logo # PLAN YOUR VISIT TO CARY DOWNTOWN FARMERS MARKET ## LOCATION You can now find us at our new permanent location on Park St., ",
+      "source_url": "https://www.caryfarmersmarket.com/plan-your-visit",
+      "own_site": true,
+      "booking_url": "https://www.caryfarmersmarket.com/plan-your-visit",
+      "lat": 35.7850897,
+      "lon": -78.7795497
+    },
+    {
+      "start": "10:30",
+      "end": "13:00",
+      "name": "Home for Entertaining",
+      "category": "cooking",
+      "category_label": "Cooking class",
+      "icon": "soup_kitchen",
+      "address": "119 West Park Street, Cary, NC",
+      "hours_open": "10:00",
+      "hours_close": "16:00",
+      "hours_status": "verified",
+      "hours_snippet": "Saturday: 10:00 am - 4:00 pm",
+      "hours_url": "https://homeforentertaining.com/products/coffee-puzzle-coffee-wonderlands",
+      "est_cost_per_person": 70,
+      "cost_note": "No price on the source; typical estimate.",
+      "total_cost": 140,
+      "why": "Open 10:00 AM to 4:00 PM on Saturday, per its page.",
+      "color": "#C2702A",
+      "description": "# Couples Cooking Classes in Cary, NC Participating in couples cooking classes in Cary, NC can be a rewarding experience, allowing you and your partner to bond, learn new skills, and enjoy delicious meals made with love.",
+      "source_url": "https://homeforentertaining.com/a/p/blogs/news/couples-cooking-classes-in-cary-nc",
+      "own_site": true,
+      "booking_url": "https://homeforentertaining.com/a/p/blogs/news/couples-cooking-classes-in-cary-nc",
+      "lat": 35.784989,
+      "lon": -78.7817046
+    },
+    {
+      "start": "13:15",
+      "end": "14:15",
+      "name": "Triangle Exchange",
+      "category": "lunch",
+      "category_label": "Lunch",
+      "icon": "lunch_dining",
+      "address": "1881 Lake Pine Dr, Cary, NC 27511",
+      "hours_open": null,
+      "hours_close": null,
+      "hours_status": "confirm",
+      "hours_snippet": null,
+      "hours_url": null,
+      "est_cost_per_person": 16,
+      "cost_note": "No price on the source; typical estimate.",
+      "total_cost": 32,
+      "why": "Placed at lunch time.",
+      "color": "#E09F1F",
+      "description": "Skip to content TriangleExchange ExploreCategoriesCitiesThe RegionBlog Search businesses For ownersSign in DirectoryFood & DrinkQuick Bites & DinersCary S Sandwich Shop # Subway 1881 Lake Pine Dr, Cary, NC 27511 Call Web",
+      "source_url": "https://triangle.exchange/biz/subway-cary-mzpx",
+      "own_site": true,
+      "booking_url": "https://triangle.exchange/biz/subway-cary-mzpx",
+      "lat": 35.7663163,
+      "lon": -78.8015636
+    }
+  ],
+  "total": 196,
+  "gaps": [],
+  "missing": [
+    {
+      "label": "Dessert and tea",
+      "reason": "nothing suitable came up in the search",
+      "options": []
+    }
+  ],
+  "locals_say": [
+    {
+      "title": "Celebrate Love at Enrigo: A Cozy Italian Bistro | TikTok",
+      "quote": "This Galentine\u2019s and Valentine\u2019s Day, celebrate love in all its forms! \ud83d\udc95 Whether it\u2019s a romantic partner, sibling, parent, or best friend, there\u2019s always a reason to go on a date. If you\u2019re looking for the perfect spot, consider a visit to ",
+      "url": "https://www.tiktok.com/@lindaeatsworld/video/7471012966587010334"
+    },
+    {
+      "title": "TikTok - Make Your Day",
+      "quote": "# TikTok - Make Your Day From the warm staff to the fresh summer drinks (mocktail or cocktail, that watermelon pineapple is a must), Gen is perfect for date night, family dinners, or your next foodie meet-up. 10/10 recommend going hungry an",
+      "url": "https://www.tiktok.com/@bobbiedenisecole/video/7503534990114802974"
+    },
+    {
+      "title": "\ud83d\udd16 Save this for your next trip to North Carolina \ud83d\udc47 AD | Here\u2019s your ... | TikTok",
+      "quote": "#visitraleigh #raleighnc #veganrestaurant #glutenfreeeats #apexnc #raleighfoodies #ncfoodfinds thehivedrive 94 \u00b72024-11-21 Holiday Date Night Idea - Part 1\ud83c\udf84\u2b07\ufe0f a m Your next night out is planned + ready to go for you \u26f8\ufe0f\ud83c\udf5d Head over to @Fenton",
+      "url": "https://www.tiktok.com/@thehivedrive/video/7359989481014938922"
+    },
+    {
+      "title": "Anastasia | NC Influencer on TikTok",
+      "quote": "\ud83c\udfac Surrounded by shopping & a movie theater\u2014perfect for a full day out We had the best time celebrating the season at @Doc B's Restaurant \u2014 it\u2019s truly one of the best spots in Cary to eat, drink, and make memories this holiday season! \ud83c\udf84 \ud83d\udccdDoc",
+      "url": "https://www.tiktok.com/@north_carolina_adventure/video/7570822481028697358"
+    }
+  ],
+  "candidates": {
+    "market": [
+      {
+        "name": "Cary Downtown Farmers Market",
+        "score": 10,
+        "url": "https://www.caryfarmersmarket.com/plan-your-visit"
+      },
+      {
+        "name": "Wake Forest Farmers Market",
+        "score": 7,
+        "url": "https://carycaramel.com/where-to-find-us"
+      },
+      {
+        "name": "Sanford Farmers Market",
+        "score": 7,
+        "url": "https://carycaramel.com/where-to-find-us"
+      },
+      {
+        "name": "Charlotte Regional Farmers Market",
+        "score": 5,
+        "url": "https://familyvacationsus.com/12-farmers-markets-in-north-carolina-locals-visit-every-weekend-without-fail"
+      },
+      {
+        "name": "Piedmont Triad Farmers Market",
+        "score": 5,
+        "url": "https://familyvacationsus.com/12-farmers-markets-in-north-carolina-locals-visit-every-weekend-without-fail"
+      },
+      {
+        "name": "WNC Farmers Market",
+        "score": 5,
+        "url": "https://familyvacationsus.com/12-farmers-markets-in-north-carolina-locals-visit-every-weekend-without-fail"
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Triangle Exchange",
+        "score": 7,
+        "url": "https://triangle.exchange/biz/subway-cary-mzpx"
+      },
+      {
+        "name": "Cary's coffee scene",
+        "score": 4,
+        "url": "https://mycoffeeexplorer.com/guides/cary-nc"
+      },
+      {
+        "name": "Coffee shops",
+        "score": 4,
+        "url": "https://mycoffeeexplorer.com/guides/cary-nc"
+      },
+      {
+        "name": "Lunch Bowls & Wraps",
+        "score": 3,
+        "url": "https://www.pineapplesol.com"
+      },
+      {
+        "name": "Verified public ratings in Cary",
+        "score": 2,
+        "url": "https://mycoffeeexplorer.com/guides/cary-nc"
+      },
+      {
+        "name": "Sandwich Delivery",
+        "score": 2,
+        "url": "https://locations.jimmyjohns.com/nc/cary/delivery-3436.html"
+      }
+    ],
+    "cooking": [
+      {
+        "name": "Cozymeal",
+        "score": 6,
+        "url": "https://www.cozymeal.com/cary/cooking-classes/pescatarian"
+      },
+      {
+        "name": "Home for Entertaining",
+        "score": 8,
+        "url": "https://homeforentertaining.com/a/p/blogs/news/couples-cooking-classes-in-cary-nc"
+      },
+      {
+        "name": "Exceptional",
+        "score": 0,
+        "url": "https://wanderlog.com/place/details/11390097/wyntons-world-cooking-school"
+      }
+    ],
+    "dessert": []
+  },
+  "stats": {
+    "searches": 0,
+    "credits": 0,
+    "cache_hits": 8
+  },
+  "engine": "Tavily search + plain-code planner",
+  "made_at": "2026-12-12T13:53:35"
+}
